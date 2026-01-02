@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coolors</title>
+    <style>
+        body {
+            margin: 0 auto;
+            background-color: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            display: flex;
+            background-color: #fff;
+            position: relative;
+            padding: 10px 5%;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+            justify-content: center;
+            z-index: 999;
+        }
+
+        .hero-container {
+            display: flex;
+            gap: 40px;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+.hero-text {
+            margin: 50px 5%;
+            text-align: left;
+            font-size: 1.15rem;
+            color: #333;
+            max-width: 900px;
+        }
+        .hero-text h1 {
+            margin-bottom: 20px;
+        }
+
+        .hero-text button {
+            padding: 12px 24px;
+            margin: 10px 5px 10px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+          .hero-image {
+            align-items: center;
+            justify-content: center;
+            max-width: 100%;
+        
+        }
+
+        /* Logo container: centered row that wraps */
+        .chnl-logos-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            padding: 40px 5%;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Use a horizontal list for logos */
+        .chnl-logo {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Each item: remove default list bullets if any */
+        .chnl-logo li {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Make all logo images the same visual size */
+        .chnl-logo img {
+            width: 120px;
+            height: 60px;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* Responsive: smaller logos on narrow screens */
+        @media (max-width: 600px) {
+            .chnl-logo img {
+                width: 80px;
+                height: 40px;
+            }
+            .chnl-logos-container {
+                padding: 20px 3%;
+                gap: 12px;
+            }
+        }
+
+        .colour-day-container {
+            display: flex;
+            gap: 40px;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            
+        }
+
+        .colour-day {
+            color: rgb(12, 12, 12);
+            padding: 30px;
+            flex: 1;       
+            
+        }
+        .colour-day-next {
+            background-color: rgb(236, 240, 241);
+            color: rgb(12, 12, 12);
+            padding: 30px;
+            flex: 1; 
+            border-radius: 8px;     
+            
+        }
+
+        .colour-day {
+            font-size: 20px;
+
+        }
+        
+
+        .colour-day-next p { 
+            margin: 0; 
+      
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 10px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .nav-links a:hover {
+            color: #007BFF;
+        }
+
+        /* Mobile responsive design */
+        @media screen and (max-width: 768px) {
+            .flex-container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .dropdown-icon {
+            font-size: 0.8rem;
+            margin-left: 4px;
+        }
+
+        .pro-level {
+            background-color: #000;
+            color: #fff !important;
+            padding: 8px 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .pro-level:hover {
+            background-color: #333;
+        }
+
+        .sign-up-btn {
+            border: 2px solid #6ac5fa;
+            color: #6ac5fa !important;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .sign-up-btn:hover {
+            background-color: #6ac5fa;
+            color: white !important;
+        }
+
+       
+
+        
+       /* This is for first button */
+        .hero-text button:first-of-type {
+            background-color: #007BFF;
+            color: white;
+        }
+    /* This is for the second button */
+        .hero-text button:last-of-type {
+            background-color: #fff;
+            border: 2px solid #007BFF;
+            color: #007BFF;
+        }
+
+        
+/* This property is preserved and prevents the image from distorting */
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            width: 400px;
+        }
+
+        h4 {
+            text-align: center;
+            /* margin: 40px 0 20px; */
+            /* margin-top: 60px;; */
+        }
+
+        h5 {
+            text-align: center;
+            margin: 30px 0 20px;
+            font-size: 1.3rem;
+        }
+
+            /* Tools Grid */
+        .tools {
+            padding: 80px 20px;
+            background-color: white;
+        }
+
+        .tools h2 {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 60px;
+            color: #1a1a2e;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .tool-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: #0935fa;
+        }
+
+        .tool-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #1a1a2e;
+        }
+
+        .tool-card p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .tool-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: #0f13f8;
+            text-decoration: none;
+            font-weight: 600;
+            transition: gap 0.3s;
+        }
+
+        .tool-link:hover {
+            gap: 10px;
+        }
+
+        @media (max-width: 71024px) {
+            .tools-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600x) {
+            .tools-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            width: 100%;
+            background-color: #f1f1f1;
+            border-top: 1px solid #0f0e0e;
+            margin: 0;
+            padding: 0;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 40px 5%;
+            max-width: 1200px; 
+            margin: 0 auto;
+        }
+
+        .footer-items {
+            flex: 1;
+            margin: 0 20px;
+            min-width: 150px;
+        }
+
+        .footer-items p {
+            font-weight: bold;
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+ 
+        .footer-items ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-items ul li {
+            padding: 5px 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .footer-items ul li:hover {
+            color: #007BFF;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><img src="icon logo.svg" alt="icon logo"></div>
+            <ul class="nav-links">
+                <li>
+                    <a href="#">TOOLS</a>
+                    <span class="dropdown-icon">▼</span>
+                </li>
+                <li><a href="#" class="pro-level">GO PRO</a></li>
+                <li><span>|</span></li>
+                <li><a href="#">SIGN IN</a></li>
+                <li><a href="#" class="sign-up-btn">SIGN UP</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1>The Superclass Colour Palettes Generator</h1>
+            <p>Create the perfect palette or get inspired by thousands of beautiful color schemes.</p>
+            <button type="button">START THE GENERATOR</button>
+            <button type="button">EXPLORE 10M PALETTE</button>
+        </div>
+        <div class="hero-image">
+            <img src="Colour image.bmp" alt="Colour image" />
+        </div>
+    </div>
+
+    <h4>Trusted by 8+ million creative minds and top companies</h4>
+
+    <div class="chnl-logos-container">
+        <ul class="chnl-logo">
+            <li>
+                <img src="github logo chnl.svg" alt="github logo">
+            </li>
+            <li>
+                <img src="dreamwork logo chnl.svg" alt="dreamwork logo">
+            </li>
+            <li>
+                <img src="netflix logo chnl.svg" alt="netflix logo">
+            </li>
+            <li>
+                <img src="disney logo chnl.svg" alt="disney logo">
+            </li>
+            <li>
+                <img src="airbnb logo chnl.svg" alt="airbnb logo">
+            </li>
+        </ul>
+    </div>
+
+    <div class="colour-day-container">
+        <div class="colour-day">
+            
+            <p>Coolors is the lightning-fast, ultra-intuitive color palette generator for designers, creators, and anyone seeking visual harmony. Instantly generate beautiful palettes by hitting the spacebar, or explore millions of popular ones. Extract colors from images, check accessibility, and preview them on real designs. Organize your palettes into projects and export them in multiple formats effortlessly across web, apps, and plugins. Now with AI!</p>
+        </div>
+        <div class="colour-day-next">
+        <h4>COLOUR OF THE DAY</h4>
+        <P> Cool aquatic freshness burst with playful tropical vibrance,evoking ocean wave and lively beach escape</P>
+        <p>                                                     </p>
+        </div>
+    </div>
+
+    <!-- Tools Section -->
+    <section class="tools">
+        <h2>Our tools, loved by millions</h2>
+        <div class="tools-grid">
+            <div class="tool-card">
+                <h3>Palette Generator</h3>
+                <p>Create beautiful color schemes in seconds with the worldwide loved palette tool. Just hit the spacebar!</p>
+                <a href="#" class="tool-link">Start the Generator →</a>
+            </div>
+            <div class="tool-card">
+                <h3>Explore Palettes</h3>
+                <p>Get inspired by thousands of beautiful color schemes. Search by colors, styles, topics or hex values.</p>
+                <a href="#" class="tool-link">Explore 10M+ palettes →</a>
+            </div>
+            <div class="tool-card">
+                <h3>Image Picker</h3>
+                <p>Extract beautiful colors from your photos and turn them into palettes for your projects.</p>
+                <a href="#" class="tool-link">Launch the image picker →</a>
+            </div>
+            <div class="tool-card">
+                <h3>Contrast Checker</h3>
+                <p>Calculate the contrast ratio of text and background colors to make your content more accessible.</p>
+                <a href="#" class="tool-link">Try the contrast checker →</a>
+            </div>
+            <div class="tool-card">
+                <h3>Palette Visualizer</h3>
+                <p>Preview your colors on real designs to see how they look in context before using them in your projects.</p>
+                <a href="#" class="tool-link">Open the visualizer →</a>
+            </div>
+            <div class="tool-card">
+                <h3>Color Picker</h3>
+                <p>Get useful color information like meaning, usage, variations, accessibility and conversion.</p>
+                <a href="#" class="tool-link">Launch the color picker →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-items">
+                <p>TOOLS</p>
+                <ul>
+                    <li>Palette Generator</li>
+                    <li>Explore Palettes</li>
+                    <li>Contrast Checker</li>
+                    <li>Palette Visualizer</li>
+                </ul>
+            </div>
+            <div class="footer-items">
+                <p>DISCOVER</p>
+                <ul>
+                    <li>List of Colors</li>
+                    <li>List of Colors</li>
+                    <li>Create a Gradient</li>
+                    <li>Make a Gradient Palette</li>
+                </ul>
+            </div>
+            <div class="footer-items">
+                <p>APP</p>
+                <ul>
+                    <li>List of Colors</li>
+                    <li>List of Colors</li>
+                    <li>Create a Gradient</li>
+                    <li>Make a Gradient Palette</li>
+                </ul>
+            </div>
+            <div class="footer-items">
+                <p>COMPANY</p>
+                <ul>
+                    <li>Pricing</li>
+                    <li>Licensing</li>
+                    <li>Terms and Conditions</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
